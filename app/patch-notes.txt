@@ -1,3 +1,8 @@
+ANDROID 2.4.0.13 — Nouveautés
+Durée attendue d’une charge : elle se base sur la durée médiane de tes charges terminées (celles de quantité proche si tu en as assez), et non plus sur une durée proportionnelle aux kilos.
+Consommation par jour : les charges récentes comptent davantage que les anciennes. L’autonomie et la prévision de l’hiver en profitent.
+Correction de bugs.
+
 ANDROID 2.4.0.12 — Nouveautés
 Prix des charges : le coût d’une charge utilise maintenant le prix payé pour son combustible, aussi dans l’aperçu « Nouvelle charge » du rechargement.
 Coût moyen par jour : calculé sur tes charges terminées, avec le prix de chaque combustible.
