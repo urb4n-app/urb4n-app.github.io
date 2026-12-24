@@ -33,3 +33,18 @@ header{border-radius:28px;margin:10px 12px 0}
 .hero-chip{left:8px}
 section[aria-labelledby=f-title] .grid{grid-template-columns:1fr}
 }
+
+/* Bouton Tutoriel bien visible */
+.nav-tuto{display:inline-flex;align-items:center;gap:8px;margin-left:auto;margin-right:12px;padding:8px 16px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:14.5px;text-decoration:none;box-shadow:0 0 0 0 #99de1366;animation:tutoPulse 2.6s ease-out infinite;transition:transform .2s}
+.nav-tuto:hover{transform:translateY(-1px)}
+.nav-tuto i{width:8px;height:8px;border-radius:50%;background:var(--accent-ink)}
+.button.tuto-btn{background:linear-gradient(135deg,#ff9a3d,#ffbd6e);color:#2b1706;box-shadow:0 0 0 0 #ff9a3d66;animation:tutoPulseWarm 2.6s ease-out infinite}
+.tuto-banner{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:22px;padding:20px 24px;border-radius:18px;text-decoration:none;color:var(--text);background:linear-gradient(120deg,#99de1324,#ff9a3d24);border:1px solid #99de1366;transition:transform .2s,border-color .2s}
+.tuto-banner:hover{transform:translateY(-3px);border-color:var(--accent)}
+.tuto-banner b{display:block;font-size:20px}
+.tuto-banner small{display:block;margin-top:4px;color:var(--muted);font-size:15px}
+.tuto-banner em{font-style:normal;font-weight:800;padding:12px 20px;border-radius:12px;background:var(--accent);color:var(--accent-ink);white-space:nowrap}
+@keyframes tutoPulse{0%{box-shadow:0 0 0 0 #99de1366}70%,100%{box-shadow:0 0 0 14px #99de1300}}
+@keyframes tutoPulseWarm{0%{box-shadow:0 0 0 0 #ff9a3d77}70%,100%{box-shadow:0 0 0 14px #ff9a3d00}}
+@media(max-width:560px){.nav-tuto{margin-right:6px;padding:7px 12px;font-size:13.5px}}
+@media(prefers-reduced-motion:reduce){.nav-tuto,.button.tuto-btn{animation:none}}
